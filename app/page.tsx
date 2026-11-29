@@ -74,7 +74,7 @@ export default function HomePage() {
       <header className="site-header">
         <div className="shell nav-wrap">
           <a className="wordmark" href="#top" aria-label="Visionar Care home">
-            <span className="mark"><span /></span><span>Visionar <b>CARE</b></span>
+            <img className="brand-logo-header" src="/brand/visionar-care-logo-header.png" alt="Visionar Care" />
           </a>
           <nav className={menuOpen ? 'nav-links nav-open' : 'nav-links'} aria-label="Main navigation">
             <a href="#services" onClick={() => setMenuOpen(false)}>Services</a>
@@ -119,7 +119,7 @@ export default function HomePage() {
 
       <section className="contact-section" id="contact"><div className="shell contact-grid"><div><div className="eyebrow eyebrow-light"><span className="eyebrow-line" /> Come say hello</div><h2>Let us find<br /><em>your next move.</em></h2><p className="dark-lead">Whether you are looking for a home or looking after one, we are ready when you are.</p><div className="contact-details"><a href={`tel:${phone}`}><span><Phone size={18} /></span><div><small>Call or WhatsApp</small><b>+254 711 843 542</b></div></a><div><span><MapPin size={18} /></span><div><small>Find us</small><b>Opposite Chieni Supermarket,<br />Naro Moru, Nyeri County</b></div></div><div><span><Clock3 size={18} /></span><div><small>We are available</small><b>Monday – Saturday, 8am – 6pm</b></div></div></div></div><div className="contact-map"><div className="map-grid" /><div className="map-pin"><MapPin size={24} fill="currentColor" /></div><div className="map-label"><b>Naro Moru</b><span>Visionar Care</span></div><a href="https://maps.google.com/?q=Naro+Moru,+Kenya" target="_blank" rel="noreferrer">Open in Google Maps <ArrowRight size={15} /></a></div></div></section>
 
-      <footer className="footer"><div className="shell footer-top"><a className="wordmark wordmark-light" href="#top"><span className="mark"><span /></span><span>Visionar <b>CARE</b></span></a><p>Property management, with a little more care.</p><nav><a href="#services">Services</a><a href="#properties">Properties</a><a href="#process">Process</a><a href="#contact">Contact</a></nav></div><div className="shell footer-bottom"><span>© 2025 Visionar Care. All rights reserved.</span><span>Naro Moru · Nyeri County · Kenya</span><span>Made for good homes.</span></div></footer>
+      <footer className="footer"><div className="shell footer-top"><a className="wordmark wordmark-light" href="#top"><img className="brand-logo-footer" src="/brand/visionar-care-logo-footer.png" alt="Visionar Care" /></a><p>Property management, with a little more care.</p><nav><a href="#services">Services</a><a href="#properties">Properties</a><a href="#process">Process</a><a href="#contact">Contact</a></nav></div><div className="shell footer-bottom"><span>© 2025 Visionar Care. All rights reserved.</span><span>Naro Moru · Nyeri County · Kenya</span><span>Made for good homes.</span></div></footer>
       <a className="floating-whatsapp" href={whatsapp} aria-label="Chat with Visionar Care on WhatsApp"><MessageCircle size={22} /><span>Chat with us</span></a>
     </main>
   );
